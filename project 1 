@@ -1,0 +1,7 @@
+function setup() {
+    createCanvas(windowWidth, WindowHeight);
+
+  }
+
+  function draw() {
+  }
